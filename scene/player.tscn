@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://uoxw73ckgysg"]
+
+[ext_resource type="Script" uid="uid://bdk2dpvtnqebw" path="res://scripts/player.gd" id="1_xo3ru"]
+[ext_resource type="Texture2D" uid="uid://dqrafioygax8h" path="res://assets/santa advent assets.png" id="2_hjaqi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ffuf4"]
+size = Vector2(123.34375, 67.9375)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1553937297]
+script = ExtResource("1_xo3ru")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1561539845]
+position = Vector2(4.671875, 0)
+shape = SubResource("RectangleShape2D_ffuf4")
+
+[node name="SantaAdventAssets" type="Sprite2D" parent="." unique_id=1877270547]
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("2_hjaqi")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1438619963]
+position = Vector2(-50, 28)

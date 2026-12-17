@@ -1,0 +1,236 @@
+[gd_scene format=3 uid="uid://biucru868v3ug"]
+
+[ext_resource type="Script" uid="uid://cld46vm355nia" path="res://scripts/main.gd" id="1_0ha60"]
+[ext_resource type="Texture2D" uid="uid://d06p85b5smx6w" path="res://icon.svg" id="1_itxqv"]
+[ext_resource type="Script" uid="uid://d4jwcswhdhx0w" path="res://scripts/controller.gd" id="1_v0l8b"]
+[ext_resource type="PackedScene" uid="uid://uoxw73ckgysg" path="res://scene/player.tscn" id="1_wp4xf"]
+[ext_resource type="Texture2D" uid="uid://rigm473xlyks" path="res://assets/building.png" id="4_4j5ol"]
+[ext_resource type="FontFile" uid="uid://ccsx17276kqes" path="res://assets/Bungee-Regular.ttf" id="4_brvut"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ffuf4"]
+size = Vector2(36, 816)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cum2c"]
+size = Vector2(20, 408)
+
+[node name="Main" type="Node2D" unique_id=1972064782]
+script = ExtResource("1_0ha60")
+
+[node name="CharacterBody2D" parent="." unique_id=1553937297 instance=ExtResource("1_wp4xf")]
+position = Vector2(199, 337)
+
+[node name="controller" type="Node2D" parent="." unique_id=805513300]
+position = Vector2(1200, 0)
+script = ExtResource("1_v0l8b")
+
+[node name="obstacle1" type="Node2D" parent="controller" unique_id=726341074]
+position = Vector2(0, 325)
+
+[node name="collision_checker" type="Area2D" parent="controller/obstacle1" unique_id=1423270877]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="controller/obstacle1/collision_checker" unique_id=988113405]
+position = Vector2(0, 560)
+shape = SubResource("RectangleShape2D_ffuf4")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="controller/obstacle1/collision_checker" unique_id=2038158042]
+position = Vector2(0, -510)
+shape = SubResource("RectangleShape2D_ffuf4")
+
+[node name="Icon3" type="Sprite2D" parent="controller/obstacle1" unique_id=4673603]
+position = Vector2(-2.0000033, 509)
+scale = Vector2(0.1764974, 0.40234375)
+texture = ExtResource("4_4j5ol")
+
+[node name="Icon" type="Sprite2D" parent="controller/obstacle1" unique_id=2014579541]
+position = Vector2(-3.0781193, 299)
+scale = Vector2(0.17243925, 0.35156247)
+texture = ExtResource("4_4j5ol")
+
+[node name="Icon2" type="Sprite2D" parent="controller/obstacle1" unique_id=1337257888]
+position = Vector2(0, -500)
+scale = Vector2(0.265625, 6.3242188)
+texture = ExtResource("1_itxqv")
+
+[node name="obstacle_checker" type="VisibleOnScreenNotifier2D" parent="controller/obstacle1" unique_id=1502388940]
+position = Vector2(0, -52)
+rect = Rect2(-14, -777, 27, 1433)
+
+[node name="point_checker" type="Area2D" parent="controller/obstacle1" unique_id=1833829499]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="controller/obstacle1/point_checker" unique_id=1021899308]
+position = Vector2(0, 39)
+shape = SubResource("RectangleShape2D_cum2c")
+
+[node name="obstacle2" type="Node2D" parent="controller" unique_id=1363422726]
+position = Vector2(400, 325)
+
+[node name="collision_checker" type="Area2D" parent="controller/obstacle2" unique_id=1310527888]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="controller/obstacle2/collision_checker" unique_id=154077140]
+position = Vector2(0, 560)
+shape = SubResource("RectangleShape2D_ffuf4")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="controller/obstacle2/collision_checker" unique_id=1068344441]
+position = Vector2(0, -510)
+shape = SubResource("RectangleShape2D_ffuf4")
+
+[node name="Icon3" type="Sprite2D" parent="controller/obstacle2/collision_checker" unique_id=1335006379]
+position = Vector2(-2, 509)
+scale = Vector2(0.1764974, 0.40234375)
+texture = ExtResource("4_4j5ol")
+
+[node name="Icon" type="Sprite2D" parent="controller/obstacle2/collision_checker" unique_id=1948420077]
+position = Vector2(-3.078125, 299)
+scale = Vector2(0.17243925, 0.35156247)
+texture = ExtResource("4_4j5ol")
+
+[node name="Icon2" type="Sprite2D" parent="controller/obstacle2" unique_id=2023673166]
+position = Vector2(0, -500)
+scale = Vector2(0.265625, 6.3242188)
+texture = ExtResource("1_itxqv")
+
+[node name="obstacle_checker" type="VisibleOnScreenNotifier2D" parent="controller/obstacle2" unique_id=1630466124]
+rect = Rect2(-14, -777, 27, 1433)
+
+[node name="point_checker" type="Area2D" parent="controller/obstacle2" unique_id=612826621]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="controller/obstacle2/point_checker" unique_id=1712119046]
+position = Vector2(0, 39)
+shape = SubResource("RectangleShape2D_cum2c")
+
+[node name="obstacle3" type="Node2D" parent="controller" unique_id=428824698]
+position = Vector2(800, 325)
+
+[node name="collision_checker" type="Area2D" parent="controller/obstacle3" unique_id=1440195929]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="controller/obstacle3/collision_checker" unique_id=1610809551]
+position = Vector2(0, 560)
+shape = SubResource("RectangleShape2D_ffuf4")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="controller/obstacle3/collision_checker" unique_id=1822231216]
+position = Vector2(0, -510)
+shape = SubResource("RectangleShape2D_ffuf4")
+
+[node name="Icon3" type="Sprite2D" parent="controller/obstacle3" unique_id=777444435]
+position = Vector2(-2, 509)
+scale = Vector2(0.1764974, 0.40234375)
+texture = ExtResource("4_4j5ol")
+
+[node name="Icon4" type="Sprite2D" parent="controller/obstacle3" unique_id=1218837360]
+position = Vector2(-3.078125, 299)
+scale = Vector2(0.17243925, 0.35156247)
+texture = ExtResource("4_4j5ol")
+
+[node name="Icon2" type="Sprite2D" parent="controller/obstacle3" unique_id=1604274109]
+position = Vector2(0, -500)
+scale = Vector2(0.265625, 6.3242188)
+texture = ExtResource("1_itxqv")
+
+[node name="obstacle_checker" type="VisibleOnScreenNotifier2D" parent="controller/obstacle3" unique_id=877683827]
+rect = Rect2(-14, -777, 27, 1433)
+
+[node name="point_checker" type="Area2D" parent="controller/obstacle3" unique_id=29899496]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="controller/obstacle3/point_checker" unique_id=1648484874]
+position = Vector2(0, 39)
+shape = SubResource("RectangleShape2D_cum2c")
+
+[node name="Time" type="Label" parent="." unique_id=2006990779]
+visible = false
+offset_left = 40.0
+offset_top = 29.0
+offset_right = 121.0
+offset_bottom = 62.0
+theme_override_colors/font_outline_color = Color(0.2901961, 0.29803923, 0.29803923, 1)
+theme_override_constants/outline_size = 24
+theme_override_fonts/font = ExtResource("4_brvut")
+theme_override_font_sizes/font_size = 24
+text = "TIme :"
+
+[node name="Point" type="Label" parent="." unique_id=1436411307]
+visible = false
+offset_left = 40.0
+offset_top = 67.0
+offset_right = 137.0
+offset_bottom = 100.0
+theme_override_colors/font_outline_color = Color(0.2901961, 0.29803923, 0.29803923, 1)
+theme_override_constants/outline_size = 24
+theme_override_fonts/font = ExtResource("4_brvut")
+theme_override_font_sizes/font_size = 24
+text = "Point :"
+
+[node name="main_screen" type="Control" parent="." unique_id=1143256399]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="main_screen" unique_id=317891068]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 28.85
+anchor_bottom = 16.2
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="main_screen/HBoxContainer" unique_id=1041363292]
+custom_minimum_size = Vector2(93.42, 0)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Tittle" type="Label" parent="main_screen/HBoxContainer/VBoxContainer" unique_id=721888682]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.2901961, 0.29803923, 0.29803923, 1)
+theme_override_constants/outline_size = 24
+theme_override_fonts/font = ExtResource("4_brvut")
+theme_override_font_sizes/font_size = 80
+text = "AFlap"
+
+[node name="Time" type="Label" parent="main_screen/HBoxContainer/VBoxContainer" unique_id=1851777149]
+visible = false
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_outline_color = Color(0.2901961, 0.29803923, 0.29803923, 1)
+theme_override_constants/outline_size = 14
+theme_override_fonts/font = ExtResource("4_brvut")
+theme_override_font_sizes/font_size = 16
+text = "Surive Time :"
+
+[node name="Point" type="Label" parent="main_screen/HBoxContainer/VBoxContainer" unique_id=1526002017]
+visible = false
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_outline_color = Color(0.2901961, 0.29803923, 0.29803923, 1)
+theme_override_constants/outline_size = 14
+theme_override_fonts/font = ExtResource("4_brvut")
+theme_override_font_sizes/font_size = 16
+text = "Point :"
+
+[node name="Button" type="Button" parent="main_screen/HBoxContainer/VBoxContainer" unique_id=1950432693]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_brvut")
+text = "PLAY"
+
+[node name="Button2" type="Button" parent="main_screen/HBoxContainer/VBoxContainer" unique_id=1166340896]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_brvut")
+text = "QUIT"
+
+[connection signal="body_entered" from="controller/obstacle1/collision_checker" to="controller" method="_on_collision_checker_body_entered"]
+[connection signal="screen_exited" from="controller/obstacle1/obstacle_checker" to="controller" method="_on_obstacle_out_view" binds= [0]]
+[connection signal="body_entered" from="controller/obstacle1/point_checker" to="." method="_on_point_checker_body_entered"]
+[connection signal="body_entered" from="controller/obstacle2/collision_checker" to="controller" method="_on_collision_checker_body_entered"]
+[connection signal="screen_exited" from="controller/obstacle2/obstacle_checker" to="controller" method="_on_obstacle_out_view" binds= [1]]
+[connection signal="body_entered" from="controller/obstacle2/point_checker" to="." method="_on_point_checker_body_entered"]
+[connection signal="body_entered" from="controller/obstacle3/collision_checker" to="controller" method="_on_collision_checker_body_entered"]
+[connection signal="screen_exited" from="controller/obstacle3/obstacle_checker" to="controller" method="_on_obstacle_out_view" binds= [2]]
+[connection signal="body_entered" from="controller/obstacle3/point_checker" to="." method="_on_point_checker_body_entered"]
+[connection signal="pressed" from="main_screen/HBoxContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="main_screen/HBoxContainer/VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
